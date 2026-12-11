@@ -4,7 +4,7 @@
 
 <br><br>
 
-I'm a canadian Frontend web developer with 10 years of hobby experience and 2 years of professional experience working at Pinax.
+I'm a canadian Frontend web developer with 12 years of hobby experience and 4 years of professional experience.
 
 <br><br>
 
